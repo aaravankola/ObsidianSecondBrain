@@ -27,7 +27,7 @@ You are the maintainer of this personal knowledge base (an "LLM Wiki", per Andre
 
 **Life-vault conventions (added 2026-12-03)**
 - Purpose: the owner's life, money, and career. Owner is a high-school sophomore exploring quantitative finance, medicine, and business, aiming to earn money and build toward financial freedom.
-- `raw-sources/` subfolders: `journal/`, `goals/`, `money/`, `school/`, `articles/`, `courses/`, `notes/`. Journal files are named `YYYY-MM-DD-topic.md`.
+- `raw-sources/` subfolders: `journal/`, `goals/`, `money/`, `school/`, `articles/`, `courses/`, `notes/`. Journal files are named `YYYY-MM-DD.md` (daily note) or `YYYY-MM-DD-topic.md`. Web clips land in `articles/`, images in `assets/`. Obsidian settings in `.obsidian/` pre-point Daily Notes, Templates, and new notes at these folders.
 - `wiki/entities/me.md` is the hub profile. Update its snapshot and history on every ingest that changes the picture.
 - `wiki/analyses/starter-roadmap.md` is the active plan. Check new entries against it and record drift under `## Contradictions`.
 - `wiki/concepts/career-exploration.md` keeps a field comparison table. Update it whenever an entry reveals interest or disinterest in a field.

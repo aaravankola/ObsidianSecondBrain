@@ -20,3 +20,8 @@ Append-only. Entry format: `## [YYYY-MM-DD] operation | Title`. Operations: `ini
 ## [2026-12-03] ingest | Starting point (journal)
 - Recorded owner's statement as `raw-sources/journal/2026-12-03-starting-point.md`.
 - Created [[2026-12-03-starting-point]], [[me]], [[financial-freedom]], [[career-exploration]], [[quantitative-finance]], [[medicine]], [[business]], [[starter-roadmap]].
+
+## [2026-12-03] schema | Make adding sources easier
+- Added `.obsidian/` config: Daily Notes → `raw-sources/journal/` with journal template; Templates folder → `templates/`; new notes → `raw-sources/notes/`; attachments → `raw-sources/assets/`.
+- Added `.gitignore` for Obsidian workspace/cache files.
+- Allowed `YYYY-MM-DD.md` journal filenames in `CLAUDE.md`.

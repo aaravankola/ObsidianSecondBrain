@@ -1,0 +1,6 @@
+{
+  "folder": "raw-sources/journal",
+  "format": "YYYY-MM-DD",
+  "template": "templates/journal-entry",
+  "autorun": false
+}
