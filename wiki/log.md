@@ -25,3 +25,6 @@ Append-only. Entry format: `## [YYYY-MM-DD] operation | Title`. Operations: `ini
 - Added `.obsidian/` config: Daily Notes → `raw-sources/journal/` with journal template; Templates folder → `templates/`; new notes → `raw-sources/notes/`; attachments → `raw-sources/assets/`.
 - Added `.gitignore` for Obsidian workspace/cache files.
 - Allowed `YYYY-MM-DD.md` journal filenames in `CLAUDE.md`.
+
+## [2026-12-03] schema | Remove duplicated idea file from CLAUDE.md
+- The full LLM Wiki text was in both `CLAUDE.md` and `raw-sources/articles/llm-wiki-karpathy.md`. Trimmed `CLAUDE.md` to the schema plus a pointer to the raw source.
